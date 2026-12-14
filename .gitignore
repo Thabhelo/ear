@@ -28,3 +28,16 @@ coverage/
 
 # system
 .DS_Store
+
+# Local secrets and developer-specific agent settings
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.claude/settings.local.json
+.codex/auth.json
+.codex/config.toml
+.cursor/mcp.json
+.cursor/settings.local.json
+.mcp.json
