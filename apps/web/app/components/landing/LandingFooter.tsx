@@ -124,7 +124,7 @@ const LandingFooter = () => {
               margin: 0,
             }}
           >
-            © 2026 Ear. Not therapy, not crisis counseling, and not a
+            © {new Date().getFullYear()} Ear. Not therapy, not crisis counseling, and not a
             substitute for emergency services.
           </p>
         </div>
